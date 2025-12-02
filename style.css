@@ -1,0 +1,63 @@
+* {
+    padding: 0;
+    margin: 0;
+    position: relative;
+}
+body {
+    background-color: hsl(233, 47%, 7%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.title {
+    color: white;
+    width: 350px;
+    left: 50px;
+    top: 50px;
+    font-family: "Inter", sans-serif;
+}
+.subtitle {
+    width: 370px;
+    left: 50px;
+    top: 80px;
+    font-family: "Inter", sans-serif;
+    color: rgba(255, 255, 255, 0.63);
+}
+.card {
+    width: 1000px;
+    height: 450px;
+    background-color: hsl(244, 37%, 16%);
+}
+.div-collection {
+    display: flex;
+    justify-content: space-between;
+    width: 350px;
+    color: white;
+    left: 50px;
+    top: 220px;
+    font-family: "Inter", sans-serif;
+}
+.collection1-1 {
+    font-size: 30px;
+}
+.collection2-1 {
+    font-size: 30px;
+}
+.collection3-1 {
+    font-size: 30px;
+}
+.collection1-2 {
+    color: rgba(255, 255, 255, 0.59);
+}
+.collection2-2 {
+    color: rgba(255, 255, 255, 0.59);
+}
+.collection3-2 {
+    color: rgba(255, 255, 255, 0.59);
+}
+img {
+    position: absolute;
+    right: 0;
+    top: -193px;
+}
